@@ -1,43 +1,83 @@
 {
 "/ar/": [
-"28191381a2",
-"2026-11-08"
+"1be14b274c",
+"2026-12-13"
 ],
 "/ar/blog/": [
-"088df0ebe2",
-"2026-11-08"
+"de68369dcd",
+"2026-12-13"
 ],
 "/ar/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "7018bd144b",
 "2026-11-08"
 ],
+"/ar/blog/email-marketing-trends-2027/": [
+"dd6e402bca",
+"2026-12-13"
+],
 "/ar/blog/escaping-the-sea-of-sameness-with-ai/": [
 "eec5e8d8da",
 "2026-11-08"
+],
+"/ar/blog/influencer-marketing-trends-2027/": [
+"c863f9781d",
+"2026-12-13"
 ],
 "/ar/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "e447982b9c",
 "2026-11-08"
 ],
+"/ar/blog/marketing-in-a-low-trust-year/": [
+"a4f501f95e",
+"2026-12-13"
+],
 "/ar/blog/media-foresight-retail-media-and-gen-z/": [
 "67c2e01292",
 "2026-11-08"
+],
+"/ar/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"582a49a991",
+"2026-12-13"
+],
+"/ar/blog/planning-q1-2027-from-december-signals/": [
+"147db5f85c",
+"2026-12-13"
+],
+"/ar/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"2771433f7d",
+"2026-12-13"
 ],
 "/ar/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "889dac4ec2",
 "2026-11-08"
 ],
+"/ar/blog/the-ai-content-backlash-what-audiences-say/": [
+"a4864b596b",
+"2026-12-13"
+],
 "/ar/blog/the-autopsy-of-a-lost-sale/": [
 "251e8e61a1",
 "2026-11-08"
+],
+"/ar/blog/the-marketing-engineer-role/": [
+"642f6f8874",
+"2026-12-13"
 ],
 "/ar/blog/the-one-signal-method/": [
 "cd367874cb",
 "2026-11-08"
 ],
+"/ar/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"068dece666",
+"2026-12-13"
+],
 "/ar/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "e720aaa82c",
 "2026-11-08"
+],
+"/ar/blog/what-is-edm-in-marketing/": [
+"3929dd66b9",
+"2026-12-13"
 ],
 "/ar/blog/when-ai-answers-replace-the-search-results-page/": [
 "71bf898442",
@@ -52,44 +92,84 @@
 "2026-11-08"
 ],
 "/de/": [
-"09d0214895",
-"2026-11-08"
+"f15d705897",
+"2026-12-13"
 ],
 "/de/blog/": [
-"ea8847bcbd",
-"2026-11-08"
+"0a02b79d9d",
+"2026-12-13"
 ],
 "/de/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "11aca4994f",
 "2026-11-08"
 ],
+"/de/blog/email-marketing-trends-2027/": [
+"28a38e6beb",
+"2026-12-13"
+],
 "/de/blog/escaping-the-sea-of-sameness-with-ai/": [
 "9497af0e20",
 "2026-11-08"
+],
+"/de/blog/influencer-marketing-trends-2027/": [
+"69aaf3b95e",
+"2026-12-13"
 ],
 "/de/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "92b5c56f7e",
 "2026-11-08"
 ],
+"/de/blog/marketing-in-a-low-trust-year/": [
+"59af2c5aa2",
+"2026-12-13"
+],
 "/de/blog/media-foresight-retail-media-and-gen-z/": [
 "a4b77d503e",
 "2026-11-08"
+],
+"/de/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"7a9fd95108",
+"2026-12-13"
+],
+"/de/blog/planning-q1-2027-from-december-signals/": [
+"de33dcfe1d",
+"2026-12-13"
+],
+"/de/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"9d662ff9f6",
+"2026-12-13"
 ],
 "/de/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "2889786fc8",
 "2026-11-08"
 ],
+"/de/blog/the-ai-content-backlash-what-audiences-say/": [
+"59e0bd76c5",
+"2026-12-13"
+],
 "/de/blog/the-autopsy-of-a-lost-sale/": [
 "9c0bcc2257",
 "2026-11-08"
+],
+"/de/blog/the-marketing-engineer-role/": [
+"04261b6c0a",
+"2026-12-13"
 ],
 "/de/blog/the-one-signal-method/": [
 "85bfea7f85",
 "2026-11-08"
 ],
+"/de/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"844821527f",
+"2026-12-13"
+],
 "/de/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "875e1b338f",
 "2026-11-08"
+],
+"/de/blog/what-is-edm-in-marketing/": [
+"38f79d4c84",
+"2026-12-13"
 ],
 "/de/blog/when-ai-answers-replace-the-search-results-page/": [
 "4f0146a13b",
@@ -104,44 +184,84 @@
 "2026-11-08"
 ],
 "/es/": [
-"ddb85c6be7",
-"2026-11-08"
+"1c0bc93b5a",
+"2026-12-13"
 ],
 "/es/blog/": [
-"74aac95623",
-"2026-11-08"
+"40d74b5047",
+"2026-12-13"
 ],
 "/es/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "98afbd049a",
 "2026-11-08"
 ],
+"/es/blog/email-marketing-trends-2027/": [
+"e9a0f2e0f7",
+"2026-12-13"
+],
 "/es/blog/escaping-the-sea-of-sameness-with-ai/": [
 "c755229555",
 "2026-11-08"
+],
+"/es/blog/influencer-marketing-trends-2027/": [
+"56aeb1917a",
+"2026-12-13"
 ],
 "/es/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "6fee4a12c4",
 "2026-11-08"
 ],
+"/es/blog/marketing-in-a-low-trust-year/": [
+"30d6f6ddd1",
+"2026-12-13"
+],
 "/es/blog/media-foresight-retail-media-and-gen-z/": [
 "3fa5602588",
 "2026-11-08"
+],
+"/es/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"ed7fd40bdb",
+"2026-12-13"
+],
+"/es/blog/planning-q1-2027-from-december-signals/": [
+"4ea91684b6",
+"2026-12-13"
+],
+"/es/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"70d31fc4c1",
+"2026-12-13"
 ],
 "/es/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "3b053847a4",
 "2026-11-08"
 ],
+"/es/blog/the-ai-content-backlash-what-audiences-say/": [
+"522fbcdf54",
+"2026-12-13"
+],
 "/es/blog/the-autopsy-of-a-lost-sale/": [
 "d24aef956c",
 "2026-11-08"
+],
+"/es/blog/the-marketing-engineer-role/": [
+"afa81f07fd",
+"2026-12-13"
 ],
 "/es/blog/the-one-signal-method/": [
 "d1abfcb814",
 "2026-11-08"
 ],
+"/es/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"7db623e515",
+"2026-12-13"
+],
 "/es/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "90964b4eaa",
 "2026-11-08"
+],
+"/es/blog/what-is-edm-in-marketing/": [
+"6a227d8a06",
+"2026-12-13"
 ],
 "/es/blog/when-ai-answers-replace-the-search-results-page/": [
 "fd891c8474",
@@ -156,44 +276,84 @@
 "2026-11-08"
 ],
 "/fil/": [
-"e0ce454d83",
-"2026-11-08"
+"ba938b3f45",
+"2026-12-13"
 ],
 "/fil/blog/": [
-"9ef1f4cb5c",
-"2026-11-08"
+"54b48066ac",
+"2026-12-13"
 ],
 "/fil/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "3a87b508e3",
 "2026-11-08"
 ],
+"/fil/blog/email-marketing-trends-2027/": [
+"999e865ee8",
+"2026-12-13"
+],
 "/fil/blog/escaping-the-sea-of-sameness-with-ai/": [
 "cd49201794",
 "2026-11-08"
+],
+"/fil/blog/influencer-marketing-trends-2027/": [
+"c40d162a7f",
+"2026-12-13"
 ],
 "/fil/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "d508887ae8",
 "2026-11-08"
 ],
+"/fil/blog/marketing-in-a-low-trust-year/": [
+"90c7dacbbe",
+"2026-12-13"
+],
 "/fil/blog/media-foresight-retail-media-and-gen-z/": [
 "d153ecd245",
 "2026-11-08"
+],
+"/fil/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"de5bd699b4",
+"2026-12-13"
+],
+"/fil/blog/planning-q1-2027-from-december-signals/": [
+"6bf5fbd078",
+"2026-12-13"
+],
+"/fil/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"1cd1dfda1f",
+"2026-12-13"
 ],
 "/fil/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "94a75ede0c",
 "2026-11-08"
 ],
+"/fil/blog/the-ai-content-backlash-what-audiences-say/": [
+"953b56d187",
+"2026-12-13"
+],
 "/fil/blog/the-autopsy-of-a-lost-sale/": [
 "dab3390c3a",
 "2026-11-08"
+],
+"/fil/blog/the-marketing-engineer-role/": [
+"0f26798a40",
+"2026-12-13"
 ],
 "/fil/blog/the-one-signal-method/": [
 "d0c1f497b8",
 "2026-11-08"
 ],
+"/fil/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"7bff512d41",
+"2026-12-13"
+],
 "/fil/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "089f17da20",
 "2026-11-08"
+],
+"/fil/blog/what-is-edm-in-marketing/": [
+"f1ed4da701",
+"2026-12-13"
 ],
 "/fil/blog/when-ai-answers-replace-the-search-results-page/": [
 "19bdc117f3",
@@ -208,44 +368,84 @@
 "2026-11-08"
 ],
 "/fr/": [
-"5022a89a9e",
-"2026-11-08"
+"2870d31b3d",
+"2026-12-13"
 ],
 "/fr/blog/": [
-"a069e570a0",
-"2026-11-08"
+"27f361f2d6",
+"2026-12-13"
 ],
 "/fr/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "8ab4ed305a",
 "2026-11-08"
 ],
+"/fr/blog/email-marketing-trends-2027/": [
+"416e4f4c50",
+"2026-12-13"
+],
 "/fr/blog/escaping-the-sea-of-sameness-with-ai/": [
 "d37f7486fc",
 "2026-11-08"
+],
+"/fr/blog/influencer-marketing-trends-2027/": [
+"3bcd719379",
+"2026-12-13"
 ],
 "/fr/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "e8d4ba1703",
 "2026-11-08"
 ],
+"/fr/blog/marketing-in-a-low-trust-year/": [
+"bacefc1c6f",
+"2026-12-13"
+],
 "/fr/blog/media-foresight-retail-media-and-gen-z/": [
 "4a0c7e98e7",
 "2026-11-08"
+],
+"/fr/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"b115f0f3bc",
+"2026-12-13"
+],
+"/fr/blog/planning-q1-2027-from-december-signals/": [
+"554e6a5a86",
+"2026-12-13"
+],
+"/fr/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"4d3cc8c9c9",
+"2026-12-13"
 ],
 "/fr/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "caaa65e711",
 "2026-11-08"
 ],
+"/fr/blog/the-ai-content-backlash-what-audiences-say/": [
+"18818ad905",
+"2026-12-13"
+],
 "/fr/blog/the-autopsy-of-a-lost-sale/": [
 "0250c9533f",
 "2026-11-08"
+],
+"/fr/blog/the-marketing-engineer-role/": [
+"80f1b1840c",
+"2026-12-13"
 ],
 "/fr/blog/the-one-signal-method/": [
 "b4eaff502f",
 "2026-11-08"
 ],
+"/fr/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"a2ce69b921",
+"2026-12-13"
+],
 "/fr/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "719478eff4",
 "2026-11-08"
+],
+"/fr/blog/what-is-edm-in-marketing/": [
+"3866e1358d",
+"2026-12-13"
 ],
 "/fr/blog/when-ai-answers-replace-the-search-results-page/": [
 "99c927b0bc",
@@ -260,44 +460,84 @@
 "2026-11-08"
 ],
 "/hi/": [
-"6142ef7a97",
-"2026-11-08"
+"ab00a37ceb",
+"2026-12-13"
 ],
 "/hi/blog/": [
-"f654d3e56f",
-"2026-11-08"
+"dc4107ef94",
+"2026-12-13"
 ],
 "/hi/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "fb4c3fe7cf",
 "2026-11-08"
 ],
+"/hi/blog/email-marketing-trends-2027/": [
+"7d57f9b653",
+"2026-12-13"
+],
 "/hi/blog/escaping-the-sea-of-sameness-with-ai/": [
 "549cc3fdf5",
 "2026-11-08"
+],
+"/hi/blog/influencer-marketing-trends-2027/": [
+"3905121401",
+"2026-12-13"
 ],
 "/hi/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "7d48846389",
 "2026-11-08"
 ],
+"/hi/blog/marketing-in-a-low-trust-year/": [
+"277fd6bc5f",
+"2026-12-13"
+],
 "/hi/blog/media-foresight-retail-media-and-gen-z/": [
 "d7ecd0c88f",
 "2026-11-08"
+],
+"/hi/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"82c4bfa9e8",
+"2026-12-13"
+],
+"/hi/blog/planning-q1-2027-from-december-signals/": [
+"f190e40ce4",
+"2026-12-13"
+],
+"/hi/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"3686f8362e",
+"2026-12-13"
 ],
 "/hi/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "b22350d485",
 "2026-11-08"
 ],
+"/hi/blog/the-ai-content-backlash-what-audiences-say/": [
+"65c7795523",
+"2026-12-13"
+],
 "/hi/blog/the-autopsy-of-a-lost-sale/": [
 "8641bf51ee",
 "2026-11-08"
+],
+"/hi/blog/the-marketing-engineer-role/": [
+"866525aca6",
+"2026-12-13"
 ],
 "/hi/blog/the-one-signal-method/": [
 "6c8b0cc161",
 "2026-11-08"
 ],
+"/hi/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"59adc591c4",
+"2026-12-13"
+],
 "/hi/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "42894957f7",
 "2026-11-08"
+],
+"/hi/blog/what-is-edm-in-marketing/": [
+"5f375c5b52",
+"2026-12-13"
 ],
 "/hi/blog/when-ai-answers-replace-the-search-results-page/": [
 "ed7bbc887f",
@@ -312,44 +552,84 @@
 "2026-11-08"
 ],
 "/id/": [
-"6b0edd03de",
-"2026-11-08"
+"bcc3ab79ab",
+"2026-12-13"
 ],
 "/id/blog/": [
-"b14709f1a8",
-"2026-11-08"
+"0edae7da2f",
+"2026-12-13"
 ],
 "/id/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "66f62c79e0",
 "2026-11-08"
 ],
+"/id/blog/email-marketing-trends-2027/": [
+"8253c51440",
+"2026-12-13"
+],
 "/id/blog/escaping-the-sea-of-sameness-with-ai/": [
 "c0fd98aad6",
 "2026-11-08"
+],
+"/id/blog/influencer-marketing-trends-2027/": [
+"4a2e892928",
+"2026-12-13"
 ],
 "/id/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "b9e9e39ac4",
 "2026-11-08"
 ],
+"/id/blog/marketing-in-a-low-trust-year/": [
+"ad343df8ff",
+"2026-12-13"
+],
 "/id/blog/media-foresight-retail-media-and-gen-z/": [
 "bbf9f49f8e",
 "2026-11-08"
+],
+"/id/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"e472b4c1bb",
+"2026-12-13"
+],
+"/id/blog/planning-q1-2027-from-december-signals/": [
+"cd1eb2dbd4",
+"2026-12-13"
+],
+"/id/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"8b9265e273",
+"2026-12-13"
 ],
 "/id/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "f2f3f072c2",
 "2026-11-08"
 ],
+"/id/blog/the-ai-content-backlash-what-audiences-say/": [
+"3c9634e07a",
+"2026-12-13"
+],
 "/id/blog/the-autopsy-of-a-lost-sale/": [
 "c0f45574fe",
 "2026-11-08"
+],
+"/id/blog/the-marketing-engineer-role/": [
+"3ead5587ce",
+"2026-12-13"
 ],
 "/id/blog/the-one-signal-method/": [
 "198e65825d",
 "2026-11-08"
 ],
+"/id/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"f037c5447b",
+"2026-12-13"
+],
 "/id/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "4a76b6f869",
 "2026-11-08"
+],
+"/id/blog/what-is-edm-in-marketing/": [
+"39aa1fbf98",
+"2026-12-13"
 ],
 "/id/blog/when-ai-answers-replace-the-search-results-page/": [
 "dbc7bbcca4",
@@ -364,44 +644,84 @@
 "2026-11-08"
 ],
 "/ja/": [
-"87465e0c51",
-"2026-11-08"
+"724c1a0183",
+"2026-12-13"
 ],
 "/ja/blog/": [
-"06622cf4ca",
-"2026-11-08"
+"6c364e5b72",
+"2026-12-13"
 ],
 "/ja/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "0bdb7377d8",
 "2026-11-08"
 ],
+"/ja/blog/email-marketing-trends-2027/": [
+"ebc8735977",
+"2026-12-13"
+],
 "/ja/blog/escaping-the-sea-of-sameness-with-ai/": [
 "140c447586",
 "2026-11-08"
+],
+"/ja/blog/influencer-marketing-trends-2027/": [
+"36d84c9ab6",
+"2026-12-13"
 ],
 "/ja/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "8769ae1b04",
 "2026-11-08"
 ],
+"/ja/blog/marketing-in-a-low-trust-year/": [
+"4d9aa76411",
+"2026-12-13"
+],
 "/ja/blog/media-foresight-retail-media-and-gen-z/": [
 "6857b11096",
 "2026-11-08"
+],
+"/ja/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"7a96e481ff",
+"2026-12-13"
+],
+"/ja/blog/planning-q1-2027-from-december-signals/": [
+"5a3b496558",
+"2026-12-13"
+],
+"/ja/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"f870929e0b",
+"2026-12-13"
 ],
 "/ja/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "a15ef28d55",
 "2026-11-08"
 ],
+"/ja/blog/the-ai-content-backlash-what-audiences-say/": [
+"fc65798e2b",
+"2026-12-13"
+],
 "/ja/blog/the-autopsy-of-a-lost-sale/": [
 "fe636c661b",
 "2026-11-08"
+],
+"/ja/blog/the-marketing-engineer-role/": [
+"7a31b0141e",
+"2026-12-13"
 ],
 "/ja/blog/the-one-signal-method/": [
 "22d610b294",
 "2026-11-08"
 ],
+"/ja/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"d6267a315d",
+"2026-12-13"
+],
 "/ja/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "9a21e5601e",
 "2026-11-08"
+],
+"/ja/blog/what-is-edm-in-marketing/": [
+"85af0992c8",
+"2026-12-13"
 ],
 "/ja/blog/when-ai-answers-replace-the-search-results-page/": [
 "c30e9b6313",
@@ -416,44 +736,84 @@
 "2026-11-08"
 ],
 "/ko/": [
-"c6fc5bb796",
-"2026-11-08"
+"7d1bde9da8",
+"2026-12-13"
 ],
 "/ko/blog/": [
-"c07f8c4190",
-"2026-11-08"
+"bdcc2c455f",
+"2026-12-13"
 ],
 "/ko/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "debcb9d301",
 "2026-11-08"
 ],
+"/ko/blog/email-marketing-trends-2027/": [
+"7e7aabd273",
+"2026-12-13"
+],
 "/ko/blog/escaping-the-sea-of-sameness-with-ai/": [
 "92f98dcbf4",
 "2026-11-08"
+],
+"/ko/blog/influencer-marketing-trends-2027/": [
+"cd8f986b60",
+"2026-12-13"
 ],
 "/ko/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "dc6a349808",
 "2026-11-08"
 ],
+"/ko/blog/marketing-in-a-low-trust-year/": [
+"c643475c22",
+"2026-12-13"
+],
 "/ko/blog/media-foresight-retail-media-and-gen-z/": [
 "578af74765",
 "2026-11-08"
+],
+"/ko/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"439671c2b4",
+"2026-12-13"
+],
+"/ko/blog/planning-q1-2027-from-december-signals/": [
+"26c45bc6c3",
+"2026-12-13"
+],
+"/ko/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"fdd3721f51",
+"2026-12-13"
 ],
 "/ko/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "0da740eff2",
 "2026-11-08"
 ],
+"/ko/blog/the-ai-content-backlash-what-audiences-say/": [
+"b73ac579ab",
+"2026-12-13"
+],
 "/ko/blog/the-autopsy-of-a-lost-sale/": [
 "c01a6a3e9b",
 "2026-11-08"
+],
+"/ko/blog/the-marketing-engineer-role/": [
+"34bbd6a137",
+"2026-12-13"
 ],
 "/ko/blog/the-one-signal-method/": [
 "7534562c93",
 "2026-11-08"
 ],
+"/ko/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"a955d09192",
+"2026-12-13"
+],
 "/ko/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "0f283c313d",
 "2026-11-08"
+],
+"/ko/blog/what-is-edm-in-marketing/": [
+"a52110fc9f",
+"2026-12-13"
 ],
 "/ko/blog/when-ai-answers-replace-the-search-results-page/": [
 "2a10a87848",
@@ -468,44 +828,84 @@
 "2026-11-08"
 ],
 "/ms/": [
-"84654912a1",
-"2026-11-08"
+"1dd86e6281",
+"2026-12-13"
 ],
 "/ms/blog/": [
-"389912a78d",
-"2026-11-08"
+"735bde06c8",
+"2026-12-13"
 ],
 "/ms/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "a443fbf822",
 "2026-11-08"
 ],
+"/ms/blog/email-marketing-trends-2027/": [
+"ce1123a4a8",
+"2026-12-13"
+],
 "/ms/blog/escaping-the-sea-of-sameness-with-ai/": [
 "5a2ca24250",
 "2026-11-08"
+],
+"/ms/blog/influencer-marketing-trends-2027/": [
+"7ce3ce9905",
+"2026-12-13"
 ],
 "/ms/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "b343bd3844",
 "2026-11-08"
 ],
+"/ms/blog/marketing-in-a-low-trust-year/": [
+"8b9235044b",
+"2026-12-13"
+],
 "/ms/blog/media-foresight-retail-media-and-gen-z/": [
 "c95194f083",
 "2026-11-08"
+],
+"/ms/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"a4f9818f2a",
+"2026-12-13"
+],
+"/ms/blog/planning-q1-2027-from-december-signals/": [
+"abf56dfbc9",
+"2026-12-13"
+],
+"/ms/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"64e63a9378",
+"2026-12-13"
 ],
 "/ms/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "87492aa319",
 "2026-11-08"
 ],
+"/ms/blog/the-ai-content-backlash-what-audiences-say/": [
+"6724416353",
+"2026-12-13"
+],
 "/ms/blog/the-autopsy-of-a-lost-sale/": [
 "ef1cdc2a0a",
 "2026-11-08"
+],
+"/ms/blog/the-marketing-engineer-role/": [
+"a9b6e80253",
+"2026-12-13"
 ],
 "/ms/blog/the-one-signal-method/": [
 "a778e5dafd",
 "2026-11-08"
 ],
+"/ms/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"1829df8971",
+"2026-12-13"
+],
 "/ms/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "2f11114564",
 "2026-11-08"
+],
+"/ms/blog/what-is-edm-in-marketing/": [
+"8d3e3058bc",
+"2026-12-13"
 ],
 "/ms/blog/when-ai-answers-replace-the-search-results-page/": [
 "e13fc55323",
@@ -520,44 +920,84 @@
 "2026-11-08"
 ],
 "/pt/": [
-"332da949bf",
-"2026-11-08"
+"85396acf45",
+"2026-12-13"
 ],
 "/pt/blog/": [
-"2f80798e35",
-"2026-11-08"
+"f3371b5edc",
+"2026-12-13"
 ],
 "/pt/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "4e27cc0f1c",
 "2026-11-08"
 ],
+"/pt/blog/email-marketing-trends-2027/": [
+"9cca7bc0ed",
+"2026-12-13"
+],
 "/pt/blog/escaping-the-sea-of-sameness-with-ai/": [
 "dc5820a037",
 "2026-11-08"
+],
+"/pt/blog/influencer-marketing-trends-2027/": [
+"f0cb8828b0",
+"2026-12-13"
 ],
 "/pt/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "34c406620c",
 "2026-11-08"
 ],
+"/pt/blog/marketing-in-a-low-trust-year/": [
+"c61f8a9995",
+"2026-12-13"
+],
 "/pt/blog/media-foresight-retail-media-and-gen-z/": [
 "53c4848356",
 "2026-11-08"
+],
+"/pt/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"a0e8d58587",
+"2026-12-13"
+],
+"/pt/blog/planning-q1-2027-from-december-signals/": [
+"aa289836d6",
+"2026-12-13"
+],
+"/pt/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"35b58daf5a",
+"2026-12-13"
 ],
 "/pt/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "448c3d6580",
 "2026-11-08"
 ],
+"/pt/blog/the-ai-content-backlash-what-audiences-say/": [
+"29c51c2a53",
+"2026-12-13"
+],
 "/pt/blog/the-autopsy-of-a-lost-sale/": [
 "75d780ac9e",
 "2026-11-08"
+],
+"/pt/blog/the-marketing-engineer-role/": [
+"81e375575c",
+"2026-12-13"
 ],
 "/pt/blog/the-one-signal-method/": [
 "1ca1ebbb2f",
 "2026-11-08"
 ],
+"/pt/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"d02aea0131",
+"2026-12-13"
+],
 "/pt/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "ae4112ac07",
 "2026-11-08"
+],
+"/pt/blog/what-is-edm-in-marketing/": [
+"c070bfb8e1",
+"2026-12-13"
 ],
 "/pt/blog/when-ai-answers-replace-the-search-results-page/": [
 "da31a260ad",
@@ -572,44 +1012,84 @@
 "2026-11-08"
 ],
 "/ru/": [
-"f2dfd6b132",
-"2026-11-08"
+"a8bd0e73ab",
+"2026-12-13"
 ],
 "/ru/blog/": [
-"db30e60646",
-"2026-11-08"
+"bc4b4f6b39",
+"2026-12-13"
 ],
 "/ru/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "7bc059a2f7",
 "2026-11-08"
 ],
+"/ru/blog/email-marketing-trends-2027/": [
+"74a22f0aa2",
+"2026-12-13"
+],
 "/ru/blog/escaping-the-sea-of-sameness-with-ai/": [
 "2e309c123c",
 "2026-11-08"
+],
+"/ru/blog/influencer-marketing-trends-2027/": [
+"a111039f94",
+"2026-12-13"
 ],
 "/ru/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "a944484fa7",
 "2026-11-08"
 ],
+"/ru/blog/marketing-in-a-low-trust-year/": [
+"2f4ae14c2b",
+"2026-12-13"
+],
 "/ru/blog/media-foresight-retail-media-and-gen-z/": [
 "d4722811d7",
 "2026-11-08"
+],
+"/ru/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"356ec6e71d",
+"2026-12-13"
+],
+"/ru/blog/planning-q1-2027-from-december-signals/": [
+"94a2c4c38e",
+"2026-12-13"
+],
+"/ru/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"dcc6975fd9",
+"2026-12-13"
 ],
 "/ru/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "4c9daaad90",
 "2026-11-08"
 ],
+"/ru/blog/the-ai-content-backlash-what-audiences-say/": [
+"743f6692c6",
+"2026-12-13"
+],
 "/ru/blog/the-autopsy-of-a-lost-sale/": [
 "3ee4285673",
 "2026-11-08"
+],
+"/ru/blog/the-marketing-engineer-role/": [
+"55e5cae5f4",
+"2026-12-13"
 ],
 "/ru/blog/the-one-signal-method/": [
 "f3243f2a64",
 "2026-11-08"
 ],
+"/ru/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"d17b74f255",
+"2026-12-13"
+],
 "/ru/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "c1aa2fc70c",
 "2026-11-08"
+],
+"/ru/blog/what-is-edm-in-marketing/": [
+"1cb19758bd",
+"2026-12-13"
 ],
 "/ru/blog/when-ai-answers-replace-the-search-results-page/": [
 "8353607c79",
@@ -624,44 +1104,84 @@
 "2026-11-08"
 ],
 "/th/": [
-"f8eb220a97",
-"2026-11-08"
+"061899f481",
+"2026-12-13"
 ],
 "/th/blog/": [
-"079318b059",
-"2026-11-08"
+"b21a85a5b0",
+"2026-12-13"
 ],
 "/th/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "7bf4f16220",
 "2026-11-08"
 ],
+"/th/blog/email-marketing-trends-2027/": [
+"679285a2f8",
+"2026-12-13"
+],
 "/th/blog/escaping-the-sea-of-sameness-with-ai/": [
 "54a19f9e30",
 "2026-11-08"
+],
+"/th/blog/influencer-marketing-trends-2027/": [
+"e940f6c0f8",
+"2026-12-13"
 ],
 "/th/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "9ea8137093",
 "2026-11-08"
 ],
+"/th/blog/marketing-in-a-low-trust-year/": [
+"56d69bb420",
+"2026-12-13"
+],
 "/th/blog/media-foresight-retail-media-and-gen-z/": [
 "e74183d63c",
 "2026-11-08"
+],
+"/th/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"03b39332cf",
+"2026-12-13"
+],
+"/th/blog/planning-q1-2027-from-december-signals/": [
+"a72d895c08",
+"2026-12-13"
+],
+"/th/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"569d20c38b",
+"2026-12-13"
 ],
 "/th/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "ad998ebf68",
 "2026-11-08"
 ],
+"/th/blog/the-ai-content-backlash-what-audiences-say/": [
+"03ef228411",
+"2026-12-13"
+],
 "/th/blog/the-autopsy-of-a-lost-sale/": [
 "e823730e30",
 "2026-11-08"
+],
+"/th/blog/the-marketing-engineer-role/": [
+"53f2a1f82f",
+"2026-12-13"
 ],
 "/th/blog/the-one-signal-method/": [
 "1f32793368",
 "2026-11-08"
 ],
+"/th/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"ae0630dd77",
+"2026-12-13"
+],
 "/th/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "d9508f31ce",
 "2026-11-08"
+],
+"/th/blog/what-is-edm-in-marketing/": [
+"7154e716cc",
+"2026-12-13"
 ],
 "/th/blog/when-ai-answers-replace-the-search-results-page/": [
 "814526920d",
@@ -676,44 +1196,84 @@
 "2026-11-08"
 ],
 "/vi/": [
-"55b4331f16",
-"2026-11-08"
+"59dd7f75b6",
+"2026-12-13"
 ],
 "/vi/blog/": [
-"1ed8c6a4b1",
-"2026-11-08"
+"6e1b71a66a",
+"2026-12-13"
 ],
 "/vi/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "0a25e021cb",
 "2026-11-08"
 ],
+"/vi/blog/email-marketing-trends-2027/": [
+"dc3ef02f8a",
+"2026-12-13"
+],
 "/vi/blog/escaping-the-sea-of-sameness-with-ai/": [
 "a916b4dd1c",
 "2026-11-08"
+],
+"/vi/blog/influencer-marketing-trends-2027/": [
+"d8418e4708",
+"2026-12-13"
 ],
 "/vi/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "59bd720772",
 "2026-11-08"
 ],
+"/vi/blog/marketing-in-a-low-trust-year/": [
+"8c4cf40464",
+"2026-12-13"
+],
 "/vi/blog/media-foresight-retail-media-and-gen-z/": [
 "31bf797bc7",
 "2026-11-08"
+],
+"/vi/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"44aa4afa18",
+"2026-12-13"
+],
+"/vi/blog/planning-q1-2027-from-december-signals/": [
+"d0e0a0a3d1",
+"2026-12-13"
+],
+"/vi/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"3f0c3c2d8b",
+"2026-12-13"
 ],
 "/vi/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "f80633a738",
 "2026-11-08"
 ],
+"/vi/blog/the-ai-content-backlash-what-audiences-say/": [
+"4f03133325",
+"2026-12-13"
+],
 "/vi/blog/the-autopsy-of-a-lost-sale/": [
 "f9595f593a",
 "2026-11-08"
+],
+"/vi/blog/the-marketing-engineer-role/": [
+"fc122717a9",
+"2026-12-13"
 ],
 "/vi/blog/the-one-signal-method/": [
 "ff5c06f136",
 "2026-11-08"
 ],
+"/vi/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"13782e89b4",
+"2026-12-13"
+],
 "/vi/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "e6af862639",
 "2026-11-08"
+],
+"/vi/blog/what-is-edm-in-marketing/": [
+"51c274ae89",
+"2026-12-13"
 ],
 "/vi/blog/when-ai-answers-replace-the-search-results-page/": [
 "80404d1065",
@@ -728,44 +1288,84 @@
 "2026-11-08"
 ],
 "/zh-hans/": [
-"e7ddfbe4b4",
-"2026-11-08"
+"e0a3ebb4f1",
+"2026-12-13"
 ],
 "/zh-hans/blog/": [
-"0e7f7599c9",
-"2026-11-08"
+"0049dad97d",
+"2026-12-13"
 ],
 "/zh-hans/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "670a11bc8d",
 "2026-11-08"
 ],
+"/zh-hans/blog/email-marketing-trends-2027/": [
+"3783014922",
+"2026-12-13"
+],
 "/zh-hans/blog/escaping-the-sea-of-sameness-with-ai/": [
 "5ad9576d6b",
 "2026-11-08"
+],
+"/zh-hans/blog/influencer-marketing-trends-2027/": [
+"d0273852bc",
+"2026-12-13"
 ],
 "/zh-hans/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "9c284eade6",
 "2026-11-08"
 ],
+"/zh-hans/blog/marketing-in-a-low-trust-year/": [
+"cae2d65484",
+"2026-12-13"
+],
 "/zh-hans/blog/media-foresight-retail-media-and-gen-z/": [
 "181ec7afe7",
 "2026-11-08"
+],
+"/zh-hans/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"40e1d5f27c",
+"2026-12-13"
+],
+"/zh-hans/blog/planning-q1-2027-from-december-signals/": [
+"e2808d6e56",
+"2026-12-13"
+],
+"/zh-hans/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"5ef8cd594d",
+"2026-12-13"
 ],
 "/zh-hans/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "c2b688a8ab",
 "2026-11-08"
 ],
+"/zh-hans/blog/the-ai-content-backlash-what-audiences-say/": [
+"3aef063bd0",
+"2026-12-13"
+],
 "/zh-hans/blog/the-autopsy-of-a-lost-sale/": [
 "bb98f7411e",
 "2026-11-08"
+],
+"/zh-hans/blog/the-marketing-engineer-role/": [
+"5770c17e01",
+"2026-12-13"
 ],
 "/zh-hans/blog/the-one-signal-method/": [
 "2469b9b3df",
 "2026-11-08"
 ],
+"/zh-hans/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"4df3edf294",
+"2026-12-13"
+],
 "/zh-hans/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "87e59ff51f",
 "2026-11-08"
+],
+"/zh-hans/blog/what-is-edm-in-marketing/": [
+"ec4873e6a1",
+"2026-12-13"
 ],
 "/zh-hans/blog/when-ai-answers-replace-the-search-results-page/": [
 "fc08d04f65",
@@ -780,44 +1380,84 @@
 "2026-11-08"
 ],
 "/zh-hant/": [
-"264060396e",
-"2026-11-08"
+"f7f2601514",
+"2026-12-13"
 ],
 "/zh-hant/blog/": [
-"1009a8e6e8",
-"2026-11-08"
+"b9f9c69fd1",
+"2026-12-13"
 ],
 "/zh-hant/blog/ai-role-in-creative-media-and-brand-marketing/": [
 "57a7617d72",
 "2026-11-08"
 ],
+"/zh-hant/blog/email-marketing-trends-2027/": [
+"367ff74c3b",
+"2026-12-13"
+],
 "/zh-hant/blog/escaping-the-sea-of-sameness-with-ai/": [
 "f00d5d2702",
 "2026-11-08"
+],
+"/zh-hant/blog/influencer-marketing-trends-2027/": [
+"fe5b5ef807",
+"2026-12-13"
 ],
 "/zh-hant/blog/marketer-imposter-syndrome-know-it-before-you-show-it/": [
 "2890d66a24",
 "2026-11-08"
 ],
+"/zh-hant/blog/marketing-in-a-low-trust-year/": [
+"7ac10b404e",
+"2026-12-13"
+],
 "/zh-hant/blog/media-foresight-retail-media-and-gen-z/": [
 "64cf8d5eee",
 "2026-11-08"
+],
+"/zh-hant/blog/new-trends-in-digital-marketing-signal-vs-noise/": [
+"0b2b9369ac",
+"2026-12-13"
+],
+"/zh-hant/blog/planning-q1-2027-from-december-signals/": [
+"5d66d6ff38",
+"2026-12-13"
+],
+"/zh-hant/blog/subscription-fatigue-what-cancel-searches-tell-marketers/": [
+"9c3148141e",
+"2026-12-13"
 ],
 "/zh-hant/blog/the-2027-marketing-team-smaller-faster-or-obsolete/": [
 "cf22bc7116",
 "2026-11-08"
 ],
+"/zh-hant/blog/the-ai-content-backlash-what-audiences-say/": [
+"b3e1a04446",
+"2026-12-13"
+],
 "/zh-hant/blog/the-autopsy-of-a-lost-sale/": [
 "4650a327ac",
 "2026-11-08"
+],
+"/zh-hant/blog/the-marketing-engineer-role/": [
+"c49b3cb4b1",
+"2026-12-13"
 ],
 "/zh-hant/blog/the-one-signal-method/": [
 "17a25078f3",
 "2026-11-08"
 ],
+"/zh-hant/blog/using-ai-in-a-marketing-team-monday-workflow/": [
+"7ec473ce53",
+"2026-12-13"
+],
 "/zh-hant/blog/vanity-metrics-the-numbers-that-make-you-feel-good/": [
 "930d1245da",
 "2026-11-08"
+],
+"/zh-hant/blog/what-is-edm-in-marketing/": [
+"5882f566ae",
+"2026-12-13"
 ],
 "/zh-hant/blog/when-ai-answers-replace-the-search-results-page/": [
 "0b6d1365d1",

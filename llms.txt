@@ -17,12 +17,22 @@
 
 ## Key pages
 - [Home](https://mondays.marketing/): Marketing Mondays: a Singapore community of marketers and a weekly YouTube show decoding one real market signal every Monday. Founded by SOMIN.
-- [Blog](https://mondays.marketing/blog/): ten articles
+- [Blog](https://mondays.marketing/blog/): twenty articles
 - [The 2027 marketing team: the talk](https://mondays.marketing/sessions/the-2027-marketing-team/): the latest session (12 October 2026), as a click-through deck. Aleks Farseev (SOMIN) on the 2027 marketing team, with replays of AI agents working on Grab Singapore social data, ending with the free plugin.
 - [Free agentic marketing plugin for Claude](https://mondays.marketing/plugin/): the workflow shown at Marketing Mondays on 12 October 2026, as a free Claude plugin with eight main skills that listen, decode, decide, make and ship from your SOMIN data.
 - [Brand guidelines](https://mondays.marketing/brand/)
 
 ## Articles
+- [Email marketing trends for 2027: the signals worth acting on](https://mondays.marketing/blog/email-marketing-trends-2027/): Searches for email marketing trends jumped this quarter. The shifts that actually change what teams should do in 2027: deliverability rules, privacy-proof metrics, AI drafting and fewer, better sends.
+- [What is EDM in marketing? Electronic direct mail, explained for Singapore teams](https://mondays.marketing/blog/what-is-edm-in-marketing/): Searches for what EDM means in marketing broke out in Singapore. A plain explanation of electronic direct mail, how it differs from a newsletter, and how to run one that people read.
+- [The marketing engineer: why the job title is trending and what the role really does](https://mondays.marketing/blog/the-marketing-engineer-role/): Searches about marketing engineer job title trends rose more than tenfold this quarter. What a marketing engineer does, why teams are hiring them, and how to grow into the role.
+- [Influencer marketing trends for 2027: what the signal says](https://mondays.marketing/blog/influencer-marketing-trends-2027/): Searches for influencer marketing strategy, platforms and KOL agencies keep rising. Five influencer trends for 2027 decoded from the data, and what Singapore teams should do about each.
+- [New trends in digital marketing: how to tell signal from noise](https://mondays.marketing/blog/new-trends-in-digital-marketing-signal-vs-noise/): Searches for new trends in digital marketing keep climbing every December. A simple test to decide which trends deserve your team's time in 2027, using this quarter's real search data.
+- [How to use ChatGPT in a marketing team: a realistic Monday workflow](https://mondays.marketing/blog/using-ai-in-a-marketing-team-monday-workflow/): Searches for how to use ChatGPT for marketing keep rising. Where AI assistants save a marketing team real time each week, where they create risk, and a simple workflow to start on Monday.
+- [Subscription fatigue: what "how to cancel" searches tell marketers](https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/): In Singapore, searches on how to cancel a marketplace VIP membership jumped this quarter. What subscription fatigue looks like, why people cancel, and how to keep members who would happily stay.
+- [Marketing in a low-trust year: scams, security alerts and your brand messages](https://mondays.marketing/blog/marketing-in-a-low-trust-year/): Scam and security terms dominated Singapore's trending searches this quarter. What a low-trust environment means for brand emails, SMS and ads, and how to make real messages easy to trust.
+- [The AI content backlash: what audiences are telling brands](https://mondays.marketing/blog/the-ai-content-backlash-what-audiences-say/): Searches for how to remove AI content from Instagram jumped about 700% this quarter. What audiences are rejecting, what they still welcome, and how creative teams should respond in 2027.
+- [Planning Q1 2027: five signals from December search data](https://mondays.marketing/blog/planning-q1-2027-from-december-signals/): A short planning guide for marketing teams: five signals from this quarter's search data, what each means for Q1 2027 and one action to put in the plan for each.
 - [The 2027 marketing team: smaller, faster, or obsolete?](https://mondays.marketing/blog/the-2027-marketing-team-smaller-faster-or-obsolete/): Signal decoded: what the 2027 marketing team looks like when AI agents take the busywork, and which human roles get more valuable, not less.
 - [The autopsy of a lost sale](https://mondays.marketing/blog/the-autopsy-of-a-lost-sale/): Signal decoded: how to run a blameless autopsy on a deal or customer you lost, and find the audience signal you missed before it cost you.
 - [AI's role in creative, media and brand marketing](https://mondays.marketing/blog/ai-role-in-creative-media-and-brand-marketing/): What we learned from the Marketing Mondays Block71 panel on AI in creative, media and brand, and the framework we still use to decide where AI leads.
@@ -44,22 +54,22 @@ Page: https://mondays.marketing/plugin/ (free download after a short form)
 
 ## Other languages
 
-- [简体中文](https://mondays.marketing/zh-hans/) · [blog](https://mondays.marketing/zh-hans/blog/) (10 articles translated)
-- [繁體中文](https://mondays.marketing/zh-hant/) · [blog](https://mondays.marketing/zh-hant/blog/) (10 articles translated)
-- [日本語](https://mondays.marketing/ja/) · [blog](https://mondays.marketing/ja/blog/) (10 articles translated)
-- [한국어](https://mondays.marketing/ko/) · [blog](https://mondays.marketing/ko/blog/) (10 articles translated)
-- [ไทย](https://mondays.marketing/th/) · [blog](https://mondays.marketing/th/blog/) (10 articles translated)
-- [Tiếng Việt](https://mondays.marketing/vi/) · [blog](https://mondays.marketing/vi/blog/) (10 articles translated)
-- [Bahasa Indonesia](https://mondays.marketing/id/) · [blog](https://mondays.marketing/id/blog/) (10 articles translated)
-- [Bahasa Melayu](https://mondays.marketing/ms/) · [blog](https://mondays.marketing/ms/blog/) (10 articles translated)
-- [हिन्दी](https://mondays.marketing/hi/) · [blog](https://mondays.marketing/hi/blog/) (10 articles translated)
-- [Filipino](https://mondays.marketing/fil/) · [blog](https://mondays.marketing/fil/blog/) (10 articles translated)
-- [Español](https://mondays.marketing/es/) · [blog](https://mondays.marketing/es/blog/) (10 articles translated)
-- [Français](https://mondays.marketing/fr/) · [blog](https://mondays.marketing/fr/blog/) (10 articles translated)
-- [Deutsch](https://mondays.marketing/de/) · [blog](https://mondays.marketing/de/blog/) (10 articles translated)
-- [Português](https://mondays.marketing/pt/) · [blog](https://mondays.marketing/pt/blog/) (10 articles translated)
-- [العربية](https://mondays.marketing/ar/) · [blog](https://mondays.marketing/ar/blog/) (10 articles translated)
-- [Русский](https://mondays.marketing/ru/) · [blog](https://mondays.marketing/ru/blog/) (10 articles translated)
+- [简体中文](https://mondays.marketing/zh-hans/) · [blog](https://mondays.marketing/zh-hans/blog/) (20 articles translated)
+- [繁體中文](https://mondays.marketing/zh-hant/) · [blog](https://mondays.marketing/zh-hant/blog/) (20 articles translated)
+- [日本語](https://mondays.marketing/ja/) · [blog](https://mondays.marketing/ja/blog/) (20 articles translated)
+- [한국어](https://mondays.marketing/ko/) · [blog](https://mondays.marketing/ko/blog/) (20 articles translated)
+- [ไทย](https://mondays.marketing/th/) · [blog](https://mondays.marketing/th/blog/) (20 articles translated)
+- [Tiếng Việt](https://mondays.marketing/vi/) · [blog](https://mondays.marketing/vi/blog/) (20 articles translated)
+- [Bahasa Indonesia](https://mondays.marketing/id/) · [blog](https://mondays.marketing/id/blog/) (20 articles translated)
+- [Bahasa Melayu](https://mondays.marketing/ms/) · [blog](https://mondays.marketing/ms/blog/) (20 articles translated)
+- [हिन्दी](https://mondays.marketing/hi/) · [blog](https://mondays.marketing/hi/blog/) (20 articles translated)
+- [Filipino](https://mondays.marketing/fil/) · [blog](https://mondays.marketing/fil/blog/) (20 articles translated)
+- [Español](https://mondays.marketing/es/) · [blog](https://mondays.marketing/es/blog/) (20 articles translated)
+- [Français](https://mondays.marketing/fr/) · [blog](https://mondays.marketing/fr/blog/) (20 articles translated)
+- [Deutsch](https://mondays.marketing/de/) · [blog](https://mondays.marketing/de/blog/) (20 articles translated)
+- [Português](https://mondays.marketing/pt/) · [blog](https://mondays.marketing/pt/blog/) (20 articles translated)
+- [العربية](https://mondays.marketing/ar/) · [blog](https://mondays.marketing/ar/blog/) (20 articles translated)
+- [Русский](https://mondays.marketing/ru/) · [blog](https://mondays.marketing/ru/blog/) (20 articles translated)
 
 ## FAQ
 - **What is Marketing Mondays?** Marketing Mondays is a Singapore community of marketers and a weekly YouTube show. Each Monday episode decodes one real market signal into a clear takeaway. The community meets in person at invite-only sessions and online through LinkedIn and WhatsApp. It was founded and is hosted by SOMIN.

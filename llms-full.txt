@@ -17,12 +17,22 @@
 
 ## Key pages
 - [Home](https://mondays.marketing/): Marketing Mondays: a Singapore community of marketers and a weekly YouTube show decoding one real market signal every Monday. Founded by SOMIN.
-- [Blog](https://mondays.marketing/blog/): ten articles
+- [Blog](https://mondays.marketing/blog/): twenty articles
 - [The 2027 marketing team: the talk](https://mondays.marketing/sessions/the-2027-marketing-team/): the latest session (12 October 2026), as a click-through deck. Aleks Farseev (SOMIN) on the 2027 marketing team, with replays of AI agents working on Grab Singapore social data, ending with the free plugin.
 - [Free agentic marketing plugin for Claude](https://mondays.marketing/plugin/): the workflow shown at Marketing Mondays on 12 October 2026, as a free Claude plugin with eight main skills that listen, decode, decide, make and ship from your SOMIN data.
 - [Brand guidelines](https://mondays.marketing/brand/)
 
 ## Articles
+- [Email marketing trends for 2027: the signals worth acting on](https://mondays.marketing/blog/email-marketing-trends-2027/): Searches for email marketing trends jumped this quarter. The shifts that actually change what teams should do in 2027: deliverability rules, privacy-proof metrics, AI drafting and fewer, better sends.
+- [What is EDM in marketing? Electronic direct mail, explained for Singapore teams](https://mondays.marketing/blog/what-is-edm-in-marketing/): Searches for what EDM means in marketing broke out in Singapore. A plain explanation of electronic direct mail, how it differs from a newsletter, and how to run one that people read.
+- [The marketing engineer: why the job title is trending and what the role really does](https://mondays.marketing/blog/the-marketing-engineer-role/): Searches about marketing engineer job title trends rose more than tenfold this quarter. What a marketing engineer does, why teams are hiring them, and how to grow into the role.
+- [Influencer marketing trends for 2027: what the signal says](https://mondays.marketing/blog/influencer-marketing-trends-2027/): Searches for influencer marketing strategy, platforms and KOL agencies keep rising. Five influencer trends for 2027 decoded from the data, and what Singapore teams should do about each.
+- [New trends in digital marketing: how to tell signal from noise](https://mondays.marketing/blog/new-trends-in-digital-marketing-signal-vs-noise/): Searches for new trends in digital marketing keep climbing every December. A simple test to decide which trends deserve your team's time in 2027, using this quarter's real search data.
+- [How to use ChatGPT in a marketing team: a realistic Monday workflow](https://mondays.marketing/blog/using-ai-in-a-marketing-team-monday-workflow/): Searches for how to use ChatGPT for marketing keep rising. Where AI assistants save a marketing team real time each week, where they create risk, and a simple workflow to start on Monday.
+- [Subscription fatigue: what "how to cancel" searches tell marketers](https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/): In Singapore, searches on how to cancel a marketplace VIP membership jumped this quarter. What subscription fatigue looks like, why people cancel, and how to keep members who would happily stay.
+- [Marketing in a low-trust year: scams, security alerts and your brand messages](https://mondays.marketing/blog/marketing-in-a-low-trust-year/): Scam and security terms dominated Singapore's trending searches this quarter. What a low-trust environment means for brand emails, SMS and ads, and how to make real messages easy to trust.
+- [The AI content backlash: what audiences are telling brands](https://mondays.marketing/blog/the-ai-content-backlash-what-audiences-say/): Searches for how to remove AI content from Instagram jumped about 700% this quarter. What audiences are rejecting, what they still welcome, and how creative teams should respond in 2027.
+- [Planning Q1 2027: five signals from December search data](https://mondays.marketing/blog/planning-q1-2027-from-december-signals/): A short planning guide for marketing teams: five signals from this quarter's search data, what each means for Q1 2027 and one action to put in the plan for each.
 - [The 2027 marketing team: smaller, faster, or obsolete?](https://mondays.marketing/blog/the-2027-marketing-team-smaller-faster-or-obsolete/): Signal decoded: what the 2027 marketing team looks like when AI agents take the busywork, and which human roles get more valuable, not less.
 - [The autopsy of a lost sale](https://mondays.marketing/blog/the-autopsy-of-a-lost-sale/): Signal decoded: how to run a blameless autopsy on a deal or customer you lost, and find the audience signal you missed before it cost you.
 - [AI's role in creative, media and brand marketing](https://mondays.marketing/blog/ai-role-in-creative-media-and-brand-marketing/): What we learned from the Marketing Mondays Block71 panel on AI in creative, media and brand, and the framework we still use to decide where AI leads.
@@ -61,6 +71,596 @@ Page: https://mondays.marketing/plugin/ (free download after a short form)
 
 
 # Full articles
+
+
+# Email marketing trends for 2027: the signals worth acting on
+URL: https://mondays.marketing/blog/email-marketing-trends-2027/ · Published 2026-12-13
+
+The email trends worth acting on in 2027 are not new formats. They are four quieter shifts: inbox providers enforcing sender rules, open rates becoming unreliable as a metric, AI making average emails cheap and plentiful, and subscribers rewarding fewer, more useful sends. Teams that clean their lists, measure clicks and replies, and write emails people would forward will win the inbox.
+
+## The signal
+
+Searches for "email marketing trends" rose about 250% on Google Trends in the three months to December 2026, and in Singapore searches for "what is EDM in marketing" broke out. Teams are rebuilding plans for 2027 and asking whether email still deserves budget. Our answer from the show: yes, but not the email most brands are sending.
+
+## The decode: four shifts that matter
+
+### 1. Inbox rules are now enforced, not suggested
+
+Since 2024, Gmail and Yahoo have required bulk senders to authenticate their domains (SPF, DKIM and DMARC), offer one-click unsubscribe and keep spam complaints low. Many teams treated this as an IT task. In 2027 it is a marketing issue: if authentication breaks or complaints rise, campaigns quietly land in spam and the dashboard still looks fine.
+
+### 2. Open rate is a weak signal
+
+Privacy features such as Apple Mail Privacy Protection pre-load images, which inflates opens. Teams still reporting open rate as the headline number are steering by a broken compass. Clicks, replies, conversions and unsubscribes tell you far more. Our piece on [vanity metrics](https://mondays.marketing/blog/vanity-metrics-the-numbers-that-make-you-feel-good/) explains why the comfortable number is often the wrong one.
+
+### 3. AI made average email free
+
+Anyone can now generate a decent-looking newsletter in minutes. The result is more volume and less attention. The emails that stand out carry something an AI draft cannot: a real opinion, first-hand data or a useful tool. That is the same lesson as [escaping the sea of sameness](https://mondays.marketing/blog/escaping-the-sea-of-sameness-with-ai/).
+
+### 4. Fewer, better sends win
+
+Subscribers are pruning. In public conversation we see more people talk about unsubscribing in bulk and setting up separate inboxes for brands. The brands that keep their place send less often and make each email worth opening.
+
+> The inbox did not get harder. It got more honest about whether people actually want your email.
+
+## A worked example
+
+A Singapore homeware retailer sent five promotional emails a week and reported strong open rates. Clicks were falling and complaints rising. The team cut to two sends: one useful styling guide and one curated offer, segmented by what customers had bought. They fixed domain authentication and moved reporting to clicks and revenue per send. Total email revenue held steady in the first month and grew in the second, with half the volume.
+
+## The takeaway
+
+This week, check three things: is your sending domain authenticated, what is your complaint rate, and which metric does your email report lead with? If it is opens, change it to clicks or revenue per send.
+
+## Checklist for 2027
+
+- SPF, DKIM and DMARC set up and monitored.
+
+- One-click unsubscribe working on every campaign.
+
+- Reporting led by clicks, replies and revenue, not opens.
+
+- Every send has one reason to exist that a reader would recognise.
+
+- Inactive subscribers re-confirmed or removed every quarter.
+
+Our sister brand [FMedia Marketing](https://fmedia.marketing/) writes about measuring channels by what they return, which applies to email too.
+
+## FAQ
+
+- **Is email marketing still worth it in 2027?** Yes, for brands that send useful emails to people who asked for them. It remains one of the few channels you own, but average promotional volume performs worse every year.
+- **Why are email open rates unreliable?** Privacy features in some email apps pre-load content, which records opens that never happened. Clicks, replies and conversions are more dependable.
+- **What are the bulk sender requirements?** Major inbox providers expect large senders to authenticate their domain, offer one-click unsubscribe and keep spam complaints low. Missing these can push email into spam.
+
+
+# What is EDM in marketing? Electronic direct mail, explained for Singapore teams
+URL: https://mondays.marketing/blog/what-is-edm-in-marketing/ · Published 2026-12-13
+
+In marketing, especially in Singapore and much of Asia, EDM stands for electronic direct mail: a designed marketing email sent to a list of subscribers or customers, usually to promote an offer, launch or event. It is the digital version of a direct mail flyer. A good EDM has one clear purpose, goes only to people who agreed to receive it and is judged by clicks and sales, not by how many were sent.
+
+## The signal
+
+In Singapore, Google Trends recorded breakout interest in "what is edm in marketing" in late 2026. The term is everyday language in Singapore agencies and job ads, but confusing for newcomers, because elsewhere EDM usually means electronic dance music. If you have been asked to "send the EDM" in your first week, this one is for you.
+
+## What does EDM mean?
+
+EDM is short for electronic direct mail. It is a marketing email, usually designed with images and buttons, sent to a list to drive a specific action: buy, book, register or visit. Think of it as the email equivalent of the flyer that used to arrive in your letterbox.
+
+## EDM vs newsletter vs transactional email
+
+- **EDM:** a campaign email with one commercial goal, such as a sale, launch or event.
+
+- **Newsletter:** a regular email whose main job is to be useful or interesting, building the relationship over time.
+
+- **Transactional email:** receipts, delivery updates and password resets, triggered by something the customer did.
+
+Many teams blur these. The best programmes keep them distinct, because each has a different job and a different measure of success.
+
+## What makes an EDM work?
+
+- **One goal.** If an EDM tries to sell five things, it usually sells none.
+
+- **Consent.** Send only to people who agreed. Singapore's PDPA and Spam Control Act set rules on consent and unsubscribing for marketing messages, so check your practice with your legal or compliance team.
+
+- **A subject line that tells the truth.** Say what is inside. Clever but vague lines win opens and lose trust.
+
+- **Mobile first.** Most EDMs are read on phones. Big buttons, short copy, images that load fast.
+
+- **A landing page that matches.** The offer in the email should be the first thing people see after they click.
+
+> An EDM is a promise in someone's inbox. Keep it small and keep it.
+
+## How do you measure an EDM?
+
+Focus on clicks, conversions and revenue per email sent, and watch unsubscribes and spam complaints. Open rates have become unreliable because of privacy features in some email apps. Our piece on [email marketing trends for 2027](https://mondays.marketing/blog/email-marketing-trends-2027/) explains why.
+
+## A worked example
+
+A Singapore events company used to send one EDM listing every event that month. Clicks were low and spread thin. It switched to one EDM per event, sent only to past attendees of similar events, with a single "book now" button and the date in the subject line. Fewer emails went out, but bookings from email rose because each one matched what the reader cared about.
+
+## The takeaway
+
+Before your next EDM, write down its single goal in one sentence. If you cannot, split it into two emails or cut it.
+
+## FAQ
+
+- **What does EDM stand for in marketing?** Electronic direct mail: a designed marketing email sent to a list of subscribers to drive a specific action, such as a purchase or registration.
+- **Is EDM the same as a newsletter?** Not quite. An EDM is a campaign email with one commercial goal; a newsletter is a regular email meant to be useful or interesting over time.
+- **What rules apply to EDMs in Singapore?** Marketing emails in Singapore are covered by rules on consent and unsubscribing, including the PDPA and the Spam Control Act. Check your process with legal or compliance.
+
+
+# The marketing engineer: why the job title is trending and what the role really does
+URL: https://mondays.marketing/blog/the-marketing-engineer-role/ · Published 2026-12-13
+
+A marketing engineer is a marketer who builds: they connect data, tools and AI agents into systems that run campaigns, reports and research with less manual work. The title is trending because AI made it possible for one person with technical skill to replace hours of repetitive work across a team. The role sits between marketing operations, analytics and creative, and it rewards curiosity more than a computer science degree.
+
+## The signal
+
+Searches about "marketing engineer job title trends" rose by more than 1,300% on Google Trends this quarter. Job boards show the same pattern: more listings that ask marketers to automate workflows, build with AI tools and connect platforms. It is one of the clearest career signals of the year.
+
+## What does a marketing engineer do?
+
+- **Automates workflows:** reporting, campaign set-up, content repurposing and lead routing.
+
+- **Builds with AI:** prompt chains and agents that draft, check and summarise, with human review built in.
+
+- **Connects data:** pulls numbers from ad platforms, CRM and analytics into one view people trust.
+
+- **Prototypes fast:** landing pages, calculators, internal tools, often in days rather than sprints.
+
+- **Keeps it safe:** handles permissions, data privacy and what should never be automated.
+
+## Why now?
+
+Two things changed. AI tools lowered the skill needed to build useful automations, and budgets tightened, so leaders want smaller teams to do more. We discussed the team shape behind this in [the 2027 marketing team](https://mondays.marketing/blog/the-2027-marketing-team-smaller-faster-or-obsolete/). The marketing engineer is the person who makes a smaller team work.
+
+## What it is not
+
+- It is not a software engineer placed in marketing. Judgement about audiences and brand still matters most.
+
+- It is not "automate everything". The best marketing engineers know which tasks need a human.
+
+- It is not only for big companies. A two-person team gains the most from one good automation.
+
+> The marketing engineer does not replace marketers. They give marketers their Mondays back.
+
+## A worked example
+
+A regional fintech's marketing team spent every Monday morning building a performance report from four platforms. A marketer with no engineering background learned to connect the data sources, added an AI summary step with a human check, and published the report automatically by 9am. The team got back about six hours a week and used them to test new creative. She was later retitled marketing engineer.
+
+## How to grow into the role
+
+- **Pick one painful, repetitive task** and automate it end to end.
+
+- **Learn the basics of data:** spreadsheets, simple scripts or no-code tools, and how APIs connect platforms.
+
+- **Build with AI, then check it.** Every automated output needs a review step until you trust it.
+
+- **Write down what you built** so others can use and maintain it.
+
+- **Show the time saved** in hours and in what the team did instead.
+
+## The takeaway
+
+This week, list the three tasks your team repeats every week. Pick one and ask: could a simple automation do the first 80%? Our sister brand [AgentC Marketing](https://agentc.marketing/) writes about building AI agents for exactly this kind of work.
+
+## FAQ
+
+- **What is a marketing engineer?** A marketer who builds systems: connecting data, tools and AI agents to automate campaigns, reporting and research, while keeping human judgement where it matters.
+- **Do I need to code to become a marketing engineer?** Not necessarily. Many start with no-code tools and spreadsheets, then learn simple scripts and how platforms connect. Curiosity and persistence matter more than a degree.
+- **Will marketing engineers replace other marketers?** No. They make smaller teams more effective by removing repetitive work, so marketers can spend more time on strategy, creative and customers.
+
+
+# Influencer marketing trends for 2027: what the signal says
+URL: https://mondays.marketing/blog/influencer-marketing-trends-2027/ · Published 2026-12-13
+
+Influencer marketing in 2027 is moving from reach to trust. The five trends to watch are smaller creators with loyal communities, briefs built around real audience questions, creator content that keeps working in search and AI answers, stricter disclosure and vetting, and long-term partnerships over one-off posts. Brands that pick creators by what their followers say, not just how many there are, will get more for less.
+
+## The signal
+
+On Google Trends this quarter, searches for "what is influencer marketing" rose about 140%, "best influencer marketing platforms" about 130% and "influencer marketing strategy" about 50%. In Singapore, searches for KOL marketing agencies broke out. Budgets are moving to creators, and teams are asking how to spend them well.
+
+## The decode: five trends for 2027
+
+### 1. Smaller creators, deeper trust
+
+Micro and niche creators often have communities that act on their advice. Expect more brands to run many small partnerships instead of one big name.
+
+### 2. Briefs built on real questions
+
+The strongest creator content answers a question the audience already asks. Listening data makes this possible at scale. Our sister brand [Somonitor](https://somonitor.ai/) writes about vetting creators with listening.
+
+### 3. Content that keeps working
+
+Creator videos rank in search and feed AI answers months later. Clear product names, specific claims and good captions extend the life of a post. [SNMRush](https://snmrush.com/) covers this in detail.
+
+### 4. Disclosure and vetting get stricter
+
+Audiences are quick to call out undisclosed ads, and brands are wary of creators who drift into controversy. Vetting will look at what followers and critics say, not only at engagement rates.
+
+### 5. Partnerships over posts
+
+One-off posts feel like ads. Creators who use a product over months build credibility the brand cannot buy in a single campaign.
+
+> Follower counts tell you who might see a post. Comments tell you who might believe it.
+
+## A worked example
+
+A Singapore wellness brand replaced one celebrity post with eight micro-creators over three months. Each answered one question from listening data, such as whether a supplement fits around a night-shift schedule. Engagement per post was lower than the celebrity's, but saves, comment questions and code redemptions were far higher, and two of the videos still appear in search.
+
+## What should teams do now?
+
+- Rebuild your creator shortlist using what followers say, not just reach.
+
+- Give every creator one real audience question to answer.
+
+- Ask for clear product names and a short written caption.
+
+- Plan at least one long-term partnership instead of several one-offs.
+
+- Agree disclosure rules in writing before anything goes live.
+
+## The takeaway
+
+Before your next creator brief, replace "talk about our product" with one question your audience is already asking. Our sister brand [Mindfuse](https://mindfuse.sg/) works on audience tensions in Southeast Asia, which is where good questions come from.
+
+## FAQ
+
+- **What is influencer marketing?** Working with creators who have engaged audiences to share, review or demonstrate a product. In Asia, these creators are often called KOLs, key opinion leaders.
+- **Are micro-influencers better than big influencers?** Not always, but they often have more trusted, specific communities. Many brands get better results from several smaller creators than one large name.
+- **How should we measure influencer campaigns?** Look beyond reach and likes to saves, comment questions, code use, search visibility and sales, and read what followers actually say.
+
+
+# New trends in digital marketing: how to tell signal from noise
+URL: https://mondays.marketing/blog/new-trends-in-digital-marketing-signal-vs-noise/ · Published 2026-12-13
+
+A digital marketing trend deserves your time if it passes four tests: people are already changing behaviour, not just talking; the change is growing over weeks, not spiking for a day; it affects your customers specifically; and there is something you can do about it this quarter. Most trend lists fail at least two of these. Use the test to pick two or three trends, not twenty.
+
+## The signal
+
+Every December, searches for "new trends in digital marketing" climb as teams build next year's plan. This year they rose about 180% on Google Trends. The problem is not a lack of trend lists. It is that most of them would not change a single decision on Monday afternoon. We wrote about that discipline in [the one signal method](https://mondays.marketing/blog/the-one-signal-method/).
+
+## The four-question test
+
+- **Is behaviour changing?** Are people doing something different, or just talking about a new technology?
+
+- **Is it growing steadily?** A one-day spike is news. Steady growth over weeks is a trend.
+
+- **Does it touch your customers?** A trend among Gen Z gamers may not matter for a B2B logistics brand.
+
+- **Can you act this quarter?** If the only action is "watch this space", park it.
+
+## Running the test on this quarter's data
+
+### Passes: AI answers in search
+
+Searches for AI search visibility grew more than tenfold, and buyers really are asking assistants before searching. Most brands can act now by checking how assistants describe them. See [when AI answers replace the search results page](https://mondays.marketing/blog/when-ai-answers-replace-the-search-results-page/).
+
+### Passes: the AI content backlash
+
+Searches for how to remove AI content from feeds rose about 700%. Audiences are changing what they engage with, and creative teams can respond this quarter. See [the AI content backlash](https://mondays.marketing/blog/the-ai-content-backlash-what-audiences-say/).
+
+### Passes for many: subscription fatigue
+
+In Singapore, searches on how to cancel a marketplace membership rose sharply. If you sell subscriptions, this is your signal. See [subscription fatigue](https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/).
+
+### Watch, do not act yet: whatever spiked for one day
+
+Some terms spike after one viral post and fall back within a week. They fail test two. Note them and move on.
+
+> A trend you cannot act on this quarter is a talking point, not a plan.
+
+## A worked example
+
+A Singapore B2B software company started its 2027 planning with a list of 22 trends from industry reports. Running the four-question test cut the list to three: AI answers in search, the marketing engineer role and email deliverability. Each became one quarterly project with an owner. The rest went into a "watch" document reviewed in June.
+
+## The takeaway
+
+Take your 2027 trend list and score each item yes or no on the four questions. Keep only the ones with four yeses, and give each an owner and a first action.
+
+## FAQ
+
+- **What are the biggest digital marketing trends for 2027?** From this quarter's data: AI answers in search, a backlash against generic AI content, subscription fatigue, creator-led trust and new marketing roles built around AI.
+- **How do I know if a marketing trend is real?** Check that behaviour is changing, the growth is steady over weeks, it affects your customers and you can act on it this quarter.
+- **How many trends should a team act on?** Usually two or three. Spreading effort across many trends means none gets done well.
+
+
+# How to use ChatGPT in a marketing team: a realistic Monday workflow
+URL: https://mondays.marketing/blog/using-ai-in-a-marketing-team-monday-workflow/ · Published 2026-12-13
+
+Marketing teams get the most from ChatGPT and similar assistants on work that is repetitive, structured and easy to check: summarising research, drafting first versions, reformatting content and preparing briefs. They get the least, and take the most risk, when they hand over judgement, facts or brand voice without review. A good team workflow assigns each task to AI, human or both, and always keeps a human check before anything goes out.
+
+## The signal
+
+Searches for "how to use chatgpt for marketing" rose about 80% on Google Trends this quarter. Most marketers already use an assistant. What they are asking now is how to use it as a team, without producing generic work or making embarrassing mistakes.
+
+## Where AI saves real time
+
+- **Summarising:** long reports, call notes, survey comments and competitor pages.
+
+- **First drafts:** briefs, outlines, email variants and social copy to edit.
+
+- **Reformatting:** turning one article into a thread, a script or a newsletter section.
+
+- **Checking:** spotting vague claims, missing steps or inconsistent terms in a draft.
+
+- **Preparing:** meeting agendas, interview questions and research plans.
+
+## Where it adds risk
+
+- **Facts and figures:** assistants can invent numbers, sources and quotes.
+
+- **Customer data:** pasting personal data into tools without approved settings can break policy and law.
+
+- **Brand voice:** unedited output drifts towards the same safe tone as everyone else.
+
+- **Strategy:** an assistant gives the average answer; your advantage is the non-average one.
+
+We explored the bigger question of roles in [will AI replace marketers?](https://mondays.marketing/blog/will-ai-replace-marketers/) The short version: it replaces tasks, not judgement.
+
+## A Monday workflow you can copy
+
+- **Monday 9am, human:** choose the week's one signal or priority.
+
+- **AI:** summarise the research and conversation behind it into one page.
+
+- **Human:** decide the point of view and the action.
+
+- **AI:** draft the brief, copy variants and formats.
+
+- **Human:** edit for voice, check every fact, approve.
+
+- **AI:** prepare the reporting template; human reads it on Friday.
+
+> Let AI do the first draft and the formatting. Keep the first idea and the final yes human.
+
+## A worked example
+
+A five-person Singapore agency team kept a shared list of every task they did in a week and marked each AI, human or both. About a third of hours were in tasks AI could draft or format. They set up shared prompts for those, with a named reviewer for each. Within a month they had saved roughly a day a week across the team, and client feedback on quality stayed the same, because the human checks stayed in place.
+
+## House rules worth agreeing
+
+- No customer personal data in tools that are not approved for it.
+
+- Every external claim is fact-checked by a person.
+
+- Shared prompts live in one place and are improved over time.
+
+- AI use is disclosed where it affects what customers see.
+
+## The takeaway
+
+On Monday, list your team's weekly tasks and label each AI, human or both. Start with the three "both" tasks that take the most time. Our sister brand [GPT3 Marketing](https://gpt3.marketing/) goes deeper on editing AI drafts so they sound like you.
+
+## FAQ
+
+- **How are marketing teams using ChatGPT?** Mostly for summarising research, drafting first versions, reformatting content and checking drafts, with people making decisions and approving final work.
+- **Is it safe to put customer data into ChatGPT?** Only in tools and settings your organisation has approved for that data. When in doubt, remove personal details first.
+- **Will AI make our content generic?** It can, if output is published unedited. Adding your own view, data and examples, and editing for voice, keeps content distinctive.
+
+
+# Subscription fatigue: what "how to cancel" searches tell marketers
+URL: https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/ · Published 2026-12-13
+
+Subscription fatigue is when customers feel they are paying for too many memberships that they do not fully use, and start cancelling. Spikes in 'how to cancel' searches usually point to three causes: surprise renewals, benefits that do not match expectations and tight budgets. Brands keep more members by making value visible, making cancelling easy and honest, and offering a pause or downgrade instead of all or nothing.
+
+## The signal
+
+In Singapore, Google Trends recorded searches for "how to cancel shopee vip subscription" rising by more than 4,000% in late 2026. It is one of the sharpest consumer signals of the quarter. The specific platform matters less than what it shows: people are auditing their subscriptions, and many cannot easily find the exit.
+
+## The decode: why people cancel
+
+- **Surprise renewals:** a free trial or low first month turns into a charge people forgot about.
+
+- **Value they cannot see:** benefits exist but customers do not notice using them.
+
+- **Budget pressure:** when costs rise, small recurring charges are the first thing people review.
+
+- **Hard exits:** when cancelling is difficult, frustration turns into public complaints.
+
+In public conversation, the strongest emotion around cancelling is not disappointment. It is feeling trapped. That feeling sticks to the brand, not only to the subscription.
+
+## What should subscription brands do?
+
+- **Show the value.** A monthly summary such as "you saved $18 on delivery this month" makes benefits visible.
+
+- **Remind before renewal.** A clear reminder a few days before a charge costs a few cancellations and earns a lot of trust.
+
+- **Offer a pause or downgrade.** Many people want less, not nothing.
+
+- **Make cancelling easy.** A simple exit protects the brand and makes people more willing to return.
+
+- **Ask why, briefly.** One question at cancellation tells you what to fix.
+
+> Customers forgive a price. They do not forgive feeling trapped.
+
+## A worked example
+
+A Singapore meal-kit brand saw cancellations peak after price rises, along with complaints that the cancel button was hidden. It moved cancellation into the main account menu, added a "skip a week" option and a pause for up to two months, and sent a renewal reminder with a summary of meals delivered. Cancellations fell by about a fifth, and complaints mentioning "trapped" or "hidden" almost disappeared.
+
+## Not a subscription brand?
+
+The signal still matters. Budget-conscious customers are reviewing every recurring cost, including your service plans, maintenance contracts and memberships. Our piece on [the autopsy of a lost sale](https://mondays.marketing/blog/the-autopsy-of-a-lost-sale/) shows how to find out why customers leave.
+
+## The takeaway
+
+This week, try to cancel your own subscription or membership as a customer would. Time it, count the steps and note how it feels. Then fix the worst step. Our sister brand [Somonitor](https://somonitor.ai/) writes about listening to marketplace and membership conversation.
+
+## FAQ
+
+- **What is subscription fatigue?** When customers feel they pay for too many subscriptions they do not fully use, and begin cancelling or avoiding new ones.
+- **Does making cancellation easy increase churn?** It can raise cancellations slightly, but it builds trust, reduces complaints and makes people more likely to return later.
+- **How can we reduce subscription churn?** Show the value members get, remind before renewals, offer pause or downgrade options and ask why people leave.
+
+
+# Marketing in a low-trust year: scams, security alerts and your brand messages
+URL: https://mondays.marketing/blog/marketing-in-a-low-trust-year/ · Published 2026-12-13
+
+When scams are in the news every week, customers treat every unexpected message as suspicious, including real ones from your brand. Marketing in a low-trust year means making genuine messages easy to verify: use consistent official channels, never ask for sensitive details, avoid urgency tricks that look like scams, and tell customers clearly what you will and will not send. Trust is now part of conversion.
+
+## The signal
+
+Through late 2026, Singapore's trending searches were full of security terms: hackers, zero-day vulnerabilities and SIM binding, an anti-scam measure that ties app access to a verified phone. Scams are a daily topic in group chats and at dinner tables. That changes how people read every message from a brand.
+
+## The decode: why real messages now look fake
+
+Scammers copy the habits of real marketing: urgent subject lines, limited-time offers, links to "verify" an account, messages from unfamiliar numbers. Customers have learned to distrust those patterns. So when a genuine brand uses them, it gets ignored, reported or blocked.
+
+- "Your account will be suspended" looks like a scam even when it is a real billing reminder.
+
+- Shortened links hide where they go.
+
+- New sender names and numbers raise suspicion.
+
+- Requests for personal details, even harmless ones, feel risky.
+
+## What should brands change?
+
+- **Use consistent official channels.** One sender name, one number, one domain, used every time.
+
+- **Never ask for sensitive details by message.** And say so, often.
+
+- **Drop scam-style urgency.** Countdown pressure and threatening language now cost more than they earn.
+
+- **Show full links to your real domain.** Let people see where they are going.
+
+- **Publish what you will send.** A simple page listing your official channels helps customers check.
+
+- **Warn when scammers copy you.** Fast, calm warnings protect customers and build credibility.
+
+> In a low-trust year, the most persuasive thing a brand can be is easy to verify.
+
+## A worked example
+
+A Singapore telco's payment reminders were being reported as spam. The SMS used urgent wording and a shortened link. The team rewrote reminders in a calm tone, used the full company domain, added "we will never ask for your password or OTP" to every message and published a page of official channels. Reports dropped, and on-time payments from SMS reminders improved, because customers stopped deleting them on sight.
+
+## What this means for creative
+
+Trust signals belong in the message, not only in the footer. Real people, real addresses, specific details and plain language all help. So does admitting limits. Our piece on [knowing it before you show it](https://mondays.marketing/blog/marketer-imposter-syndrome-know-it-before-you-show-it/) makes a related point about confidence that comes from evidence.
+
+## The takeaway
+
+This week, read your last five customer emails and SMS as if you were worried about scams. Rewrite anything that would make you suspicious. Our sister brand [SNMRush](https://snmrush.com/) covers how trust signals also shape what AI answers say about your brand.
+
+## FAQ
+
+- **Why are customers ignoring our SMS and emails?** In a high-scam environment, messages that look urgent, come from unfamiliar senders or use shortened links are often treated as scams, even when they are genuine.
+- **What should brand messages avoid during scam season?** Threatening or urgent language, shortened links, requests for personal details and new or inconsistent sender names.
+- **How can we help customers spot fake messages?** Use consistent official channels, publish a page listing them, state what you will never ask for and warn customers quickly when scammers copy you.
+
+
+# The AI content backlash: what audiences are telling brands
+URL: https://mondays.marketing/blog/the-ai-content-backlash-what-audiences-say/ · Published 2026-12-13
+
+Audiences are not rejecting AI. They are rejecting AI content that feels deceptive, generic or careless, especially fake people and places presented as real. They still welcome AI that is useful, clearly disclosed or obviously playful. For creative teams, the response is to use AI for craft and speed, keep real people and real proof at the centre, and say plainly when AI shaped what people see.
+
+## The signal
+
+Searches for "how to remove ai content from instagram post" rose about 700% on Google Trends in late 2026, and searches for AI content detectors kept growing. At the same time, brands are producing more AI-generated images and video than ever. That gap between what brands publish and what audiences want is the signal.
+
+## The decode: what audiences are rejecting
+
+- **Deception:** AI people presented as real customers, staff or creators.
+
+- **Sameness:** the glossy, generic look that makes every feed feel identical.
+
+- **Carelessness:** odd hands, wrong text, invented details that show nobody checked.
+
+- **Replacement:** brands seen as using AI to avoid paying artists or local talent.
+
+## What audiences still welcome
+
+- AI used for something useful: translation, accessibility, personalised recommendations.
+
+- Playful, obviously stylised work that does not pretend to be real.
+
+- Behind-the-scenes use that makes a product or service better.
+
+We first discussed this on the show in [AI's role in creative, media and brand marketing](https://mondays.marketing/blog/ai-role-in-creative-media-and-brand-marketing/). The data since then has only sharpened the point.
+
+> The question audiences ask is not "is this AI?" It is "is this honest?"
+
+## A worked example
+
+A Singapore fashion label ran a campaign with AI-generated models in local street scenes. Comments quickly filled with "is this AI?" and frustration that real models and photographers were not used. For the next drop, the label used real local models shot by a local photographer, and used AI only to create backgrounds for a clearly labelled "imagined cities" series. Comments shifted back to the clothes, and the labelled series was shared as a creative idea rather than a shortcut.
+
+## How creative teams should respond
+
+- **Keep real people real.** Never present AI-generated humans as customers, staff or reviewers.
+
+- **Disclose when it matters.** If AI shapes what people see or believe, say so plainly.
+
+- **Use AI for craft, not as a shortcut.** Faster iterations, better variants, more testing.
+
+- **Check everything.** Hands, text, logos and facts.
+
+- **Listen after posting.** If comments turn to "is this AI?", the campaign has stopped being about you.
+
+## The takeaway
+
+Before your next AI-assisted campaign goes live, ask one question in the review: would our audience feel misled if they knew how this was made? If yes, change the work or disclose it. Our sister brand [Somonitor](https://somonitor.ai/) writes about listening to audience reactions to AI content, and [GPT3 Marketing](https://gpt3.marketing/) about editing AI drafts.
+
+## FAQ
+
+- **Are audiences against AI-generated content?** Not in general. They push back on AI content that is deceptive, generic or careless, and accept AI that is useful, disclosed or clearly playful.
+- **Should brands label AI-generated content?** When AI affects what people see or believe, especially images of people or places, clear disclosure protects trust.
+- **How can we use AI in creative without backlash?** Use it for speed and craft, keep real people and proof central, check every detail and listen to comments after posting.
+
+
+# Planning Q1 2027: five signals from December search data
+URL: https://mondays.marketing/blog/planning-q1-2027-from-december-signals/ · Published 2026-12-13
+
+The five signals from December search data that should shape Q1 2027 plans are: AI answers becoming a front door to brands, a backlash against generic AI content, subscription fatigue, a low-trust environment driven by scams, and new hybrid roles such as the marketing engineer. Each needs one owner and one concrete action in the first quarter, not a slide in a trends deck.
+
+## Why plan from signals?
+
+Most annual plans start from last year's budget. We prefer to start from what changed. Here are five signals from Google Trends in the last quarter of 2026, each with one Q1 action. Pick the ones that touch your customers; leave the rest.
+
+## 1. AI answers are a new front door
+
+**Signal:** searches for AI search visibility grew more than tenfold; in Singapore, searches on getting rid of AI Overviews also spiked. **Q1 action:** ask five AI assistants twenty questions about your category and record how they describe you. See [when AI answers replace the search results page](https://mondays.marketing/blog/when-ai-answers-replace-the-search-results-page/).
+
+## 2. Audiences are tired of generic AI content
+
+**Signal:** searches for removing AI content from feeds rose about 700%. **Q1 action:** add an honesty check to creative reviews. See [the AI content backlash](https://mondays.marketing/blog/the-ai-content-backlash-what-audiences-say/).
+
+## 3. Subscription fatigue is real
+
+**Signal:** cancel searches for a major marketplace membership jumped in Singapore. **Q1 action:** test your own cancel flow and add a pause option. See [subscription fatigue](https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/).
+
+## 4. Trust is now part of conversion
+
+**Signal:** scam and security terms dominated trending searches. **Q1 action:** rewrite customer messages that look like scams and publish your official channels. See [marketing in a low-trust year](https://mondays.marketing/blog/marketing-in-a-low-trust-year/).
+
+## 5. New roles are forming
+
+**Signal:** searches about the marketing engineer job title rose more than tenfold. **Q1 action:** automate one repetitive weekly task and measure the time saved. See [the marketing engineer](https://mondays.marketing/blog/the-marketing-engineer-role/).
+
+> A plan is a list of decisions. If a trend does not lead to a decision, it is not in the plan.
+
+## How to turn this into a plan
+
+- **Score each signal** using the four-question test in [signal vs noise](https://mondays.marketing/blog/new-trends-in-digital-marketing-signal-vs-noise/).
+
+- **Keep two or three.** More than that and none gets done.
+
+- **Name an owner** for each and a date for the first action.
+
+- **Decide the measure** before you start: what will tell you it worked?
+
+- **Review in March.** Keep, change or drop.
+
+## A worked example
+
+A Singapore consumer brand used this format in a one-hour planning session. Signals one, three and four touched their customers. Each got an owner, a first action due in January and a measure. The trends deck they used the year before had 40 slides and no owners. This plan fit on one page.
+
+## The takeaway
+
+Book one hour this week with your team. Go through the five signals, keep the two or three that matter to your customers, and leave with names and dates. Our community members do this together at our sessions; you are welcome to join one.
+
+## FAQ
+
+- **What should be in a Q1 2027 marketing plan?** A small number of priorities based on real signals, each with an owner, a first action, a measure and a review date.
+- **Which marketing signals matter most for 2027?** From this quarter's data: AI answers in search, the backlash against generic AI content, subscription fatigue, trust and scams, and new AI-era roles.
+- **How many priorities should a quarterly plan have?** Two or three is usually enough. More priorities spread effort thin and few get finished.
 
 
 # The 2027 marketing team: smaller, faster, or obsolete?
